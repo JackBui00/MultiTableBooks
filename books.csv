@@ -1,0 +1,201 @@
+book_id,title,publisher,published_date,page_count,average_rating,ratings_count,language,list_price,buyable,search_category
+B00001,Hidden Secrets 1,Springer,1993-03-20,639,2.44,6963,de,66.34,yes,Children
+B00002,Lost Handbook 2,O'Reilly Media,2016-12-01,678,3.49,8685,it,116.02,yes,History
+B00003,Quick Stories 3,Wiley,1998-03-20,416,3.59,3451,ja,108.25,yes,Technology
+B00004,Practical Guide 4,Packt,2021-10-09,121,2.6,8566,ja,7.99,yes,Self-Help
+B00005,Essential Journey 5,Simon & Schuster,2023-03-07,157,4.94,4923,en,44.79,yes,Children
+B00006,Lost Journey 6,No Starch Press,2013-01-15,332,2.93,7389,es,79.16,yes,Non-Fiction
+B00007,Deep Guide 7,Hachette,2007-12-24,783,2.51,1211,en,6.15,yes,Children
+B00008,Deep Principles 8,Macmillan,2024-09-26,446,4.03,3047,ja,94.62,yes,Technology
+B00009,Modern Stories 9,Wiley,1997-09-27,155,2.96,9646,pt,38.6,yes,Children
+B00010,Deep Stories 10,Springer,2006-12-02,552,3.1,8103,fr,76.32,yes,History
+B00011,Essential Secrets 11,Packt,1994-03-18,611,4.0,2579,pt,101.74,yes,History
+B00012,Essential Secrets 12,Packt,2018-09-26,215,3.3,9100,pt,119.91,yes,Technology
+B00013,Modern Secrets 13,Macmillan,2021-04-29,806,4.98,1326,ja,110.19,yes,Children
+B00014,Ancient Principles 14,Penguin Random House,2019-01-09,341,3.1,260,en,91.62,yes,Data Science
+B00015,Deep Journey 15,HarperCollins,1995-02-04,294,2.76,6554,ja,23.9,yes,Fiction
+B00016,Deep Techniques 16,Springer,2006-12-15,624,3.56,5315,pt,93.89,yes,Technology
+B00017,Modern Principles 17,Hachette,2015-09-06,93,1.55,9020,fr,33.72,yes,Children
+B00018,Ancient Techniques 18,No Starch Press,2012-04-22,798,2.13,8980,it,117.22,yes,Data Science
+B00019,Essential Secrets 19,Hachette,2014-01-12,233,4.23,1858,en,118.34,yes,Biography
+B00020,Hidden Principles 20,Penguin Random House,1993-09-17,413,4.39,6081,ja,60.34,yes,Technology
+B00021,Quick Techniques 21,Hachette,2005-12-10,491,1.01,869,fr,83.5,yes,Technology
+B00022,Practical Guide 22,Simon & Schuster,2003-02-04,293,3.99,1790,fr,63.73,yes,Technology
+B00023,Hidden Techniques 23,Wiley,2004-02-02,148,2.1,8576,pt,55.67,yes,Self-Help
+B00024,Quick Principles 24,O'Reilly Media,1995-05-02,431,4.61,7094,en,102.07,yes,Non-Fiction
+B00025,Practical Principles 25,O'Reilly Media,1996-10-17,497,1.84,6963,de,47.85,yes,Data Science
+B00026,Lost Guide 26,Hachette,1996-10-21,731,4.26,2449,de,51.72,yes,Technology
+B00027,Ancient Journey 27,Wiley,2015-05-11,659,1.3,6698,it,38.7,yes,Children
+B00028,Deep Techniques 28,No Starch Press,1990-04-06,691,2.36,6718,zh,6.72,yes,Children
+B00029,Lost Secrets 29,Wiley,2022-12-18,199,2.39,4814,fr,102.11,yes,Biography
+B00030,Deep Handbook 30,Wiley,2015-01-13,641,4.73,3938,en,48.91,yes,Biography
+B00031,Ancient Principles 31,Macmillan,2012-12-19,549,1.79,4877,en,62.96,yes,Non-Fiction
+B00032,Lost Secrets 32,HarperCollins,2023-12-02,818,1.68,8731,es,60.58,yes,Self-Help
+B00033,Deep Techniques 33,HarperCollins,2018-10-29,824,4.43,2787,en,28.12,yes,History
+B00034,Deep Secrets 34,Simon & Schuster,1995-08-03,868,1.01,6242,de,10.77,yes,Biography
+B00035,Quick Guide 35,Simon & Schuster,2004-05-29,313,2.18,2903,es,98.45,yes,Fiction
+B00036,Lost Stories 36,Packt,2020-12-23,588,4.04,4098,it,101.31,yes,Non-Fiction
+B00037,Hidden Guide 37,No Starch Press,2009-11-24,549,4.81,1590,de,115.67,yes,Self-Help
+B00038,Deep Principles 38,HarperCollins,2020-04-15,287,1.54,4466,pt,97.45,yes,Children
+B00039,Quick Secrets 39,Simon & Schuster,2005-08-06,758,4.16,3517,ja,57.28,yes,Data Science
+B00040,Essential Secrets 40,No Starch Press,2013-05-12,562,2.76,5130,it,20.36,yes,Self-Help
+B00041,Quick Guide 41,Simon & Schuster,1996-11-24,417,3.46,8396,de,43.11,yes,Non-Fiction
+B00042,Essential Handbook 42,Wiley,2014-11-08,360,3.89,1536,fr,75.07,yes,History
+B00043,Hidden Stories 43,Springer,2024-09-16,93,2.47,2463,pt,96.92,yes,Self-Help
+B00044,Lost Journey 44,Hachette,2000-03-07,150,4.34,4313,de,17.55,yes,History
+B00045,Modern Guide 45,Packt,1993-11-21,733,4.98,2635,zh,8.55,yes,Self-Help
+B00046,Lost Secrets 46,Simon & Schuster,2005-02-13,148,3.87,3206,pt,105.76,yes,Data Science
+B00047,Quick Journey 47,Springer,1999-11-08,63,3.92,8152,de,50.69,yes,Technology
+B00048,Practical Techniques 48,No Starch Press,1991-08-17,150,2.19,1653,es,10.32,yes,Data Science
+B00049,Lost Stories 49,Springer,1996-03-11,290,2.96,7478,it,82.9,yes,Self-Help
+B00050,Ancient Journey 50,Wiley,2014-05-07,722,4.4,1597,ja,119.38,yes,Children
+B00051,Essential Principles 51,Macmillan,1996-03-08,244,3.05,4933,zh,97.71,yes,Biography
+B00052,Hidden Principles 52,Packt,2012-07-28,129,3.01,3778,zh,114.4,no,Self-Help
+B00053,Essential Guide 53,No Starch Press,2001-04-13,440,4.19,9529,ja,22.61,yes,Biography
+B00054,Deep Principles 54,Macmillan,2021-05-09,341,1.76,9566,de,35.19,yes,Biography
+B00055,Practical Handbook 55,Packt,2003-10-13,213,2.72,2486,pt,74.6,yes,Non-Fiction
+B00056,Practical Secrets 56,Penguin Random House,2000-04-17,605,2.27,2479,en,65.15,yes,Non-Fiction
+B00057,Deep Stories 57,Springer,2008-09-25,886,2.44,9651,en,116.93,yes,Biography
+B00058,Ancient Guide 58,Springer,2016-12-12,604,1.72,477,es,90.18,yes,Fiction
+B00059,Hidden Journey 59,Springer,1993-09-04,102,4.12,7059,en,87.55,yes,Data Science
+B00060,Modern Handbook 60,Wiley,2009-04-15,328,4.41,7895,pt,86.38,yes,Fiction
+B00061,Modern Stories 61,HarperCollins,2014-08-03,716,2.95,5321,fr,37.88,yes,History
+B00062,Quick Handbook 62,O'Reilly Media,2015-09-30,206,1.53,9296,en,16.93,yes,Non-Fiction
+B00063,Modern Stories 63,Simon & Schuster,2013-12-09,459,1.66,1876,it,36.98,yes,Technology
+B00064,Lost Principles 64,No Starch Press,2018-07-14,54,4.62,1468,es,113.14,yes,Data Science
+B00065,Ancient Techniques 65,Simon & Schuster,1997-05-10,682,1.93,2519,zh,105.48,yes,History
+B00066,Deep Guide 66,Hachette,2012-04-03,406,3.34,7819,fr,37.23,yes,Children
+B00067,Hidden Stories 67,No Starch Press,2017-11-10,302,4.31,3101,fr,77.93,yes,Biography
+B00068,Essential Journey 68,Penguin Random House,2000-06-20,852,2.96,2436,ja,75.16,yes,Self-Help
+B00069,Essential Stories 69,HarperCollins,2002-01-14,608,4.66,4254,pt,60.3,yes,Non-Fiction
+B00070,Modern Stories 70,No Starch Press,2012-10-15,70,2.45,3392,zh,94.18,yes,Children
+B00071,Practical Techniques 71,No Starch Press,2009-05-25,567,3.68,9616,zh,52.91,yes,Children
+B00072,Deep Secrets 72,No Starch Press,2007-05-08,136,4.46,6507,ja,60.16,yes,Non-Fiction
+B00073,Hidden Secrets 73,Hachette,1998-01-14,778,3.21,9054,ja,38.86,yes,Fiction
+B00074,Modern Secrets 74,Penguin Random House,1990-05-28,68,2.34,4390,zh,94.27,no,Non-Fiction
+B00075,Modern Secrets 75,Simon & Schuster,2020-11-04,392,3.93,6365,zh,84.67,yes,Fiction
+B00076,Essential Techniques 76,O'Reilly Media,2011-09-03,485,2.05,1162,ja,97.18,yes,History
+B00077,Practical Secrets 77,Packt,1992-12-14,92,2.71,4385,ja,70.8,yes,Non-Fiction
+B00078,Essential Handbook 78,Wiley,1996-07-14,655,4.85,7366,en,71.79,yes,Non-Fiction
+B00079,Hidden Journey 79,Hachette,2001-03-08,595,1.1,1932,it,108.97,yes,Data Science
+B00080,Ancient Techniques 80,Wiley,1990-08-20,272,1.22,2866,ja,41.99,yes,Data Science
+B00081,Quick Journey 81,Penguin Random House,2013-11-23,109,1.51,79,it,16.59,yes,Data Science
+B00082,Hidden Journey 82,Penguin Random House,2000-03-23,402,1.41,6821,pt,38.99,yes,Fiction
+B00083,Ancient Guide 83,No Starch Press,2016-08-09,757,2.96,6726,es,94.54,yes,Self-Help
+B00084,Essential Journey 84,Simon & Schuster,1990-10-06,138,3.93,5498,en,99.79,yes,Data Science
+B00085,Essential Secrets 85,O'Reilly Media,2010-05-06,371,1.61,825,de,87.68,yes,Technology
+B00086,Ancient Stories 86,Hachette,2015-01-22,568,3.5,6690,es,23.84,yes,Children
+B00087,Hidden Techniques 87,Simon & Schuster,2021-10-21,372,3.69,3648,ja,100.94,yes,Non-Fiction
+B00088,Ancient Handbook 88,Packt,2002-02-01,153,2.14,8480,es,40.82,yes,Children
+B00089,Essential Secrets 89,Springer,2009-09-16,283,1.92,9695,ja,71.87,yes,Fiction
+B00090,Deep Journey 90,Packt,2006-07-19,432,1.42,2560,es,66.18,yes,Children
+B00091,Deep Guide 91,Penguin Random House,2009-12-17,692,2.13,886,it,79.58,yes,Technology
+B00092,Essential Techniques 92,Wiley,2003-01-14,694,3.64,5541,zh,59.18,yes,Technology
+B00093,Practical Handbook 93,Springer,2022-03-24,289,3.54,833,it,32.26,yes,Self-Help
+B00094,Modern Principles 94,Springer,2022-02-06,632,2.19,4381,en,12.47,yes,Biography
+B00095,Ancient Techniques 95,Simon & Schuster,1992-10-10,153,1.92,4531,fr,73.51,yes,History
+B00096,Modern Principles 96,O'Reilly Media,2009-07-01,648,1.77,6150,en,8.86,yes,Self-Help
+B00097,Deep Techniques 97,Simon & Schuster,2016-07-04,153,4.91,7469,pt,101.16,yes,Technology
+B00098,Practical Journey 98,Hachette,1996-09-26,797,1.9,5530,es,73.01,yes,Self-Help
+B00099,Lost Stories 99,Wiley,2012-05-06,647,4.5,4240,pt,44.61,yes,Technology
+B00100,Deep Stories 100,Springer,2010-04-23,584,3.9,1961,en,83.47,yes,Biography
+B00101,Ancient Journey 101,No Starch Press,2011-05-06,586,4.12,3183,zh,56.82,yes,Non-Fiction
+B00102,Lost Guide 102,Simon & Schuster,2017-09-03,162,2.92,4403,de,39.09,yes,Non-Fiction
+B00103,Practical Stories 103,Hachette,2018-12-05,604,4.86,9354,zh,40.46,yes,Technology
+B00104,Deep Handbook 104,Simon & Schuster,2020-07-09,375,1.64,3469,fr,54.45,yes,History
+B00105,Essential Stories 105,Springer,2007-03-11,483,2.09,995,es,6.75,yes,Self-Help
+B00106,Practical Techniques 106,Wiley,2003-08-17,92,1.6,7848,it,66.97,yes,Fiction
+B00107,Essential Secrets 107,Macmillan,2003-02-07,426,2.73,2004,en,109.41,yes,Non-Fiction
+B00108,Deep Handbook 108,Packt,2011-05-21,814,3.09,3018,en,111.28,yes,Non-Fiction
+B00109,Quick Journey 109,Macmillan,2018-12-17,480,3.24,2200,ja,21.45,yes,Non-Fiction
+B00110,Essential Principles 110,Springer,1997-04-21,612,2.8,4581,ja,46.44,yes,Self-Help
+B00111,Deep Journey 111,O'Reilly Media,2001-09-28,497,3.28,7941,it,119.47,no,Children
+B00112,Practical Handbook 112,Springer,2019-02-26,660,1.58,6347,pt,63.85,yes,Children
+B00113,Lost Stories 113,O'Reilly Media,2003-10-10,853,4.07,5871,en,51.42,yes,Non-Fiction
+B00114,Practical Secrets 114,Macmillan,1997-10-20,448,3.98,2324,es,26.34,yes,Non-Fiction
+B00115,Essential Stories 115,Hachette,2006-11-02,490,2.49,9084,zh,77.69,yes,Fiction
+B00116,Quick Techniques 116,Penguin Random House,1999-06-20,419,4.0,6205,pt,74.0,yes,Children
+B00117,Modern Secrets 117,Wiley,2004-04-05,204,1.15,3274,zh,114.17,yes,Data Science
+B00118,Essential Stories 118,Simon & Schuster,1998-02-07,874,1.39,6722,it,41.68,yes,Non-Fiction
+B00119,Lost Stories 119,Simon & Schuster,2021-05-07,219,3.35,9536,de,116.68,yes,Technology
+B00120,Essential Principles 120,No Starch Press,2000-06-30,782,1.54,5922,en,86.88,yes,Biography
+B00121,Quick Secrets 121,Packt,2003-11-13,166,3.68,3025,zh,36.45,yes,History
+B00122,Modern Secrets 122,Penguin Random House,2006-09-17,535,1.09,201,pt,27.02,yes,History
+B00123,Essential Secrets 123,Simon & Schuster,1995-01-15,707,1.9,8409,de,69.99,yes,Technology
+B00124,Ancient Stories 124,Macmillan,1995-11-19,580,2.47,3071,es,54.33,yes,Non-Fiction
+B00125,Practical Stories 125,Simon & Schuster,1990-05-10,884,2.6,7340,fr,82.69,yes,History
+B00126,Lost Principles 126,No Starch Press,1999-10-06,584,2.75,4726,en,24.44,yes,Non-Fiction
+B00127,Lost Principles 127,Springer,2021-03-12,290,4.84,3483,zh,92.45,yes,Biography
+B00128,Modern Stories 128,HarperCollins,2005-08-05,645,1.75,8070,fr,108.07,yes,Technology
+B00129,Deep Secrets 129,Wiley,2022-07-07,199,2.14,9311,fr,96.75,yes,Biography
+B00130,Hidden Journey 130,Springer,2021-06-13,391,4.25,1152,en,13.1,yes,Non-Fiction
+B00131,Ancient Guide 131,Packt,2000-09-21,836,4.83,8281,fr,71.07,yes,Fiction
+B00132,Ancient Journey 132,O'Reilly Media,2005-06-07,401,2.64,580,es,106.69,yes,Children
+B00133,Modern Journey 133,O'Reilly Media,2007-09-23,55,1.42,1994,es,52.56,yes,History
+B00134,Modern Guide 134,Simon & Schuster,1993-08-01,890,2.6,8287,pt,85.07,yes,Biography
+B00135,Deep Stories 135,No Starch Press,1994-04-30,589,3.87,3243,pt,74.74,yes,Self-Help
+B00136,Practical Guide 136,Springer,2010-08-01,878,3.54,9601,es,30.04,yes,Children
+B00137,Practical Secrets 137,Wiley,2023-09-16,746,2.36,3726,pt,111.29,yes,Technology
+B00138,Lost Guide 138,HarperCollins,2020-01-24,476,3.19,284,it,53.42,yes,Self-Help
+B00139,Lost Principles 139,Macmillan,2007-01-22,836,2.77,6492,ja,68.74,yes,Non-Fiction
+B00140,Deep Secrets 140,Wiley,1995-09-10,554,2.05,4892,ja,61.16,no,Data Science
+B00141,Modern Stories 141,Macmillan,2001-02-02,508,1.25,4211,es,97.03,yes,Data Science
+B00142,Hidden Secrets 142,Hachette,1993-04-10,286,3.92,4963,pt,76.76,yes,History
+B00143,Quick Techniques 143,Wiley,2002-12-17,538,4.57,2226,es,40.86,yes,Self-Help
+B00144,Modern Techniques 144,Macmillan,2004-07-26,877,2.77,1387,it,52.44,yes,Children
+B00145,Hidden Principles 145,Wiley,2016-10-14,386,1.37,5216,en,61.56,no,Data Science
+B00146,Lost Guide 146,Hachette,2000-03-22,792,3.59,7528,fr,63.36,yes,History
+B00147,Ancient Handbook 147,Hachette,2005-12-10,895,1.78,1242,pt,7.46,yes,Children
+B00148,Lost Stories 148,Springer,2016-01-07,392,3.33,9239,ja,97.36,yes,Fiction
+B00149,Quick Secrets 149,Hachette,1994-07-26,109,3.54,4401,ja,42.06,yes,Biography
+B00150,Quick Secrets 150,Macmillan,1992-03-13,495,4.23,4591,ja,40.11,yes,Children
+B00151,Modern Secrets 151,Wiley,2011-06-29,270,4.53,57,zh,87.47,yes,History
+B00152,Essential Techniques 152,Macmillan,1994-04-07,128,1.7,6702,pt,38.2,yes,Self-Help
+B00153,Essential Journey 153,Springer,1993-06-07,728,2.72,6361,ja,31.91,yes,History
+B00154,Modern Journey 154,Packt,1994-05-14,615,4.02,2620,zh,17.91,yes,Non-Fiction
+B00155,Hidden Principles 155,Packt,2000-04-26,738,2.76,8648,ja,69.06,yes,Technology
+B00156,Lost Secrets 156,O'Reilly Media,1998-02-23,355,4.93,2859,fr,86.94,yes,Non-Fiction
+B00157,Quick Techniques 157,No Starch Press,1995-02-26,248,4.01,5848,fr,28.99,yes,History
+B00158,Essential Techniques 158,O'Reilly Media,2001-09-24,696,4.75,6993,zh,93.23,yes,Self-Help
+B00159,Practical Principles 159,Simon & Schuster,2004-07-04,648,4.09,6895,ja,6.22,yes,Technology
+B00160,Practical Stories 160,O'Reilly Media,2003-06-29,728,2.42,7466,en,105.2,yes,Fiction
+B00161,Modern Guide 161,Springer,2009-06-24,52,1.91,9252,pt,34.9,yes,Biography
+B00162,Modern Handbook 162,HarperCollins,1996-05-16,704,1.83,5376,pt,85.61,yes,Data Science
+B00163,Hidden Stories 163,HarperCollins,2001-07-12,740,3.29,5623,pt,89.75,yes,Biography
+B00164,Modern Handbook 164,No Starch Press,2015-01-06,527,3.02,851,ja,14.54,yes,Technology
+B00165,Modern Handbook 165,No Starch Press,1999-08-18,557,1.85,4868,it,53.8,yes,Self-Help
+B00166,Practical Handbook 166,Springer,1991-04-23,52,2.98,3087,ja,13.1,yes,Fiction
+B00167,Hidden Journey 167,Simon & Schuster,2012-03-16,217,3.07,7380,pt,87.76,yes,Self-Help
+B00168,Quick Techniques 168,Packt,2024-04-22,696,3.51,5741,it,82.02,yes,Biography
+B00169,Practical Journey 169,Wiley,2001-12-08,731,3.72,1012,en,28.92,yes,Fiction
+B00170,Ancient Journey 170,Packt,2010-08-31,746,3.99,4662,zh,56.03,yes,Self-Help
+B00171,Modern Principles 171,Simon & Schuster,2014-10-27,334,2.81,3828,it,32.23,yes,Self-Help
+B00172,Quick Techniques 172,Packt,2012-09-12,451,1.24,7198,it,52.71,yes,Non-Fiction
+B00173,Lost Journey 173,Hachette,2023-10-07,185,3.98,858,ja,101.98,yes,Data Science
+B00174,Quick Handbook 174,Wiley,1999-06-10,227,4.17,6153,zh,10.69,yes,Data Science
+B00175,Ancient Handbook 175,HarperCollins,1996-07-21,78,3.76,5690,es,104.92,yes,Fiction
+B00176,Deep Handbook 176,Springer,2013-06-08,779,3.98,1202,ja,6.87,yes,Self-Help
+B00177,Quick Techniques 177,No Starch Press,2019-07-30,837,4.0,3273,de,36.51,yes,History
+B00178,Hidden Secrets 178,Simon & Schuster,1998-04-02,654,2.55,7384,en,91.98,yes,Fiction
+B00179,Hidden Journey 179,Packt,2004-02-04,427,2.04,5201,it,11.46,yes,Data Science
+B00180,Quick Guide 180,Penguin Random House,1996-01-23,882,1.4,4009,pt,72.94,yes,Self-Help
+B00181,Ancient Guide 181,Hachette,2009-07-12,875,4.98,3184,en,96.47,yes,Data Science
+B00182,Quick Guide 182,Wiley,1994-08-04,832,3.27,176,it,98.64,yes,Children
+B00183,Deep Secrets 183,Penguin Random House,1992-07-19,684,2.73,8253,ja,70.23,yes,Non-Fiction
+B00184,Quick Handbook 184,No Starch Press,2022-11-15,666,1.17,5891,zh,95.08,yes,Technology
+B00185,Ancient Stories 185,O'Reilly Media,2016-09-19,205,1.57,5008,ja,55.24,yes,Non-Fiction
+B00186,Modern Techniques 186,Hachette,2004-11-05,596,2.93,4301,fr,28.08,no,Data Science
+B00187,Quick Principles 187,Springer,2015-01-25,474,2.23,8149,pt,17.48,yes,History
+B00188,Essential Techniques 188,Hachette,1995-08-04,437,2.29,8019,ja,80.21,yes,Children
+B00189,Essential Secrets 189,O'Reilly Media,1992-03-14,390,3.88,4803,pt,75.14,yes,Self-Help
+B00190,Practical Principles 190,Macmillan,2010-07-06,380,4.56,5810,ja,119.25,yes,Biography
+B00191,Deep Principles 191,Hachette,2021-08-25,181,2.42,1322,it,41.86,yes,Children
+B00192,Quick Techniques 192,Penguin Random House,2018-07-14,648,4.09,4294,pt,17.38,yes,Non-Fiction
+B00193,Modern Guide 193,Hachette,2001-05-28,359,3.48,1387,ja,39.7,yes,Biography
+B00194,Ancient Principles 194,Hachette,2014-02-11,568,2.4,5036,zh,100.67,yes,History
+B00195,Ancient Handbook 195,Hachette,2022-07-02,624,4.96,3081,es,93.09,yes,Non-Fiction
+B00196,Lost Stories 196,Hachette,1996-08-08,178,2.11,8578,zh,32.82,yes,Technology
+B00197,Practical Techniques 197,Wiley,1993-07-04,660,2.72,2959,es,94.71,yes,Fiction
+B00198,Ancient Principles 198,Macmillan,2017-03-19,761,2.48,8204,en,81.59,yes,Fiction
+B00199,Lost Guide 199,O'Reilly Media,1991-05-08,881,2.0,9181,zh,47.8,yes,Technology
+B00200,Essential Journey 200,Wiley,2004-05-22,851,2.07,4367,zh,50.3,yes,Children
